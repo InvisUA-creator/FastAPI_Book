@@ -33,8 +33,8 @@
 
 1. **Клонувати репозиторій**
    ```bash
-   git clone https://github.com/your-username/packt-todo-app.git
-   cd packt-todo-app
+   git clone https://github.com/InvisUA-creator/FastAPI_Book.git
+   cd FastAPI_Book
    ```
 
 2. **Створити віртуальне середовище**
