@@ -1,0 +1,4 @@
+# Ignore pip cache
+__pycache__/
+venv/
+*.pyc

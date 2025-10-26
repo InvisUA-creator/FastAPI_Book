@@ -1,0 +1,38 @@
+{% extends "home.html" %}
+
+{% block todo_container %}
+<main class="container d-flex flex-column align-items-center justify-content-center" style="min-height: 70vh;">
+
+  <section class="w-100" style="max-width: 500px;">
+    <form method="post" class="mb-4">
+      <div class="input-group">
+        <input
+          type="text"
+          name="item"
+          class="form-control"
+          placeholder="Введіть завдання..."
+          required
+        />
+        <button class="btn btn-primary" type="submit">Додати</button>
+      </div>
+    </form>
+
+    {% if todos %}
+    <div class="card">
+      <div class="card-header text-center">
+        <strong>Список завдань</strong>
+      </div>
+      <ul class="list-group list-group-flush">
+        {% for todo in todos %}
+        <li class="list-group-item text-center">
+          {{ loop.index }}. {{ todo.item }}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% else %}
+    <p class="text-center text-muted">Поки немає жодного завдання 😌</p>
+    {% endif %}
+  </section>
+</main>
+{% endblock %}
